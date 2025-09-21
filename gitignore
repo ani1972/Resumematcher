@@ -1,0 +1,43 @@
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment & config files
+.env
+*.env
+config.json
+
+# IDE/project settings
+.vscode/
+.idea/
+*.iml
+
+# Data files (resume PDFs, test outputs)
+resumes/*.pdf
+output/*.json
+*.csv
+
+# Coverage / testing
+htmlcov/
+.coverage
+.tox/
+.pytest_cache/

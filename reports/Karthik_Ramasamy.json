@@ -1,0 +1,36 @@
+{
+  "candidate_name": "Karthik Ramasamy",
+  "matched_required_skills": [
+    "Python",
+    "REST APIs",
+    "SQL",
+    "Debugging and Code Review"
+  ],
+  "missing_required_skills": [
+    "Version Control (Git)"
+  ],
+  "matched_optional_skills": [
+    "Docker",
+    "AWS Lambda",
+    "Flask",
+    "CI/CD Pipelines"
+  ],
+  "education_match": 1.0,
+  "experience_match": 1.0,
+  "keywords_matched": [
+    "Python",
+    "REST APIs",
+    "SQL",
+    "Debugging and Code Review",
+    "Docker",
+    "AWS Lambda",
+    "Flask",
+    "CI/CD Pipelines"
+  ],
+  "soft_skills_match": 0.0,
+  "resume_summary": "Karthik Ramasamy | Trichy | karthik.ram@example.com",
+  "match_score": 0.81,
+  "city_tier_match": true,
+  "longest_tenure_months": 61,
+  "final_score": 81
+}
